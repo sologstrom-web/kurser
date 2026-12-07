@@ -1,43 +1,43 @@
 {
- "opdateret_utc": "2026-12-07T15:45:09Z",
+ "opdateret_utc": "2026-12-07T16:00:12Z",
  "kurser": {
   "ASND": {
-   "kurs": 279.62,
+   "kurs": 278.99,
    "forrige_luk": 281.26,
-   "i_dag_pct": -0.58,
+   "i_dag_pct": -0.81,
    "52u_hoej": 286.15,
    "52u_lav": 188.08
   },
   "NU": {
-   "kurs": 12.18,
+   "kurs": 12.14,
    "forrige_luk": 11.98,
-   "i_dag_pct": 1.63,
+   "i_dag_pct": 1.29,
    "52u_hoej": 18.98,
    "52u_lav": 11.2
   },
   "SGI": {
-   "kurs": 63.51,
+   "kurs": 63.46,
    "forrige_luk": 64.97,
-   "i_dag_pct": -2.25,
+   "i_dag_pct": -2.32,
    "52u_hoej": 98.56,
    "52u_lav": 57.5
   },
   "ZTS": {
-   "kurs": 82.85,
+   "kurs": 82.86,
    "forrige_luk": 81.3,
-   "i_dag_pct": 1.91,
+   "i_dag_pct": 1.92,
    "52u_hoej": 132.49,
    "52u_lav": 68.77
   },
   "GOOGL": {
-   "kurs": 289.87,
+   "kurs": 288.71,
    "forrige_luk": 282.33,
-   "i_dag_pct": 2.67,
+   "i_dag_pct": 2.26,
    "52u_hoej": 408.61,
    "52u_lav": 262.73
   },
   "ISRG": {
-   "kurs": 415.69,
+   "kurs": 415.68,
    "forrige_luk": 421.64,
    "i_dag_pct": -1.41,
    "52u_hoej": 603.88,
@@ -51,37 +51,37 @@
    "52u_lav": 126.4
   },
   "NOVO-B.CO": {
-   "kurs": 282.65,
+   "kurs": 282.75,
    "forrige_luk": 286.2,
-   "i_dag_pct": -1.24,
+   "i_dag_pct": -1.21,
    "52u_hoej": 409.95,
    "52u_lav": 224.25
   },
   "NVDA": {
-   "kurs": 130.9,
+   "kurs": 132.04,
    "forrige_luk": 133.99,
-   "i_dag_pct": -2.3,
+   "i_dag_pct": -1.46,
    "52u_hoej": 243.37,
    "52u_lav": 124.5
   },
   "^GSPC": {
-   "kurs": 7237.08,
+   "kurs": 7224.83,
    "forrige_luk": 7297.07,
-   "i_dag_pct": -0.82,
+   "i_dag_pct": -0.99,
    "52u_hoej": 7844.52,
    "52u_lav": 6316.91
   },
   "^IXIC": {
-   "kurs": 23888.05,
+   "kurs": 23829.93,
    "forrige_luk": 24192.29,
-   "i_dag_pct": -1.26,
+   "i_dag_pct": -1.5,
    "52u_hoej": 27722.75,
    "52u_lav": 20690.25
   },
   "DKK=X": {
    "kurs": 6.88,
    "forrige_luk": 6.9,
-   "i_dag_pct": -0.37,
+   "i_dag_pct": -0.35,
    "52u_hoej": 6.92,
    "52u_lav": 6.21
   }
