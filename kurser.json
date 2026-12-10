@@ -1,5 +1,5 @@
 {
- "opdateret_utc": "2026-12-10T09:15:08Z",
+ "opdateret_utc": "2026-12-10T09:30:09Z",
  "kurser": {
   "ASND": {
    "kurs": 273.82,
@@ -10,8 +10,8 @@
   },
   "NU": {
    "kurs": 13.03,
-   "forrige_luk": 12.32,
-   "i_dag_pct": 5.76,
+   "forrige_luk": 13.05,
+   "i_dag_pct": -0.12,
    "52u_hoej": 18.98,
    "52u_lav": 11.2
   },
@@ -51,9 +51,9 @@
    "52u_lav": 126.4
   },
   "NOVO-B.CO": {
-   "kurs": 287.65,
+   "kurs": 289.45,
    "forrige_luk": 285.15,
-   "i_dag_pct": 0.88,
+   "i_dag_pct": 1.51,
    "52u_hoej": 409.95,
    "52u_lav": 224.25
   },
@@ -81,7 +81,7 @@
   "DKK=X": {
    "kurs": 6.88,
    "forrige_luk": 6.86,
-   "i_dag_pct": 0.29,
+   "i_dag_pct": 0.25,
    "52u_hoej": 6.92,
    "52u_lav": 6.21
   }
