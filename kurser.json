@@ -1,24 +1,24 @@
 {
- "opdateret_utc": "2026-12-11T14:45:11Z",
+ "opdateret_utc": "2026-12-11T15:00:17Z",
  "kurser": {
   "ASND": {
-   "kurs": 267.65,
+   "kurs": 268.44,
    "forrige_luk": 266.9,
-   "i_dag_pct": 0.28,
+   "i_dag_pct": 0.58,
    "52u_hoej": 286.15,
    "52u_lav": 188.08
   },
   "NU": {
-   "kurs": 12.61,
+   "kurs": 12.68,
    "forrige_luk": 12.25,
-   "i_dag_pct": 2.98,
+   "i_dag_pct": 3.47,
    "52u_hoej": 18.98,
    "52u_lav": 11.2
   },
   "SGI": {
-   "kurs": 63.21,
+   "kurs": 63.37,
    "forrige_luk": 61.43,
-   "i_dag_pct": 2.9,
+   "i_dag_pct": 3.16,
    "52u_hoej": 98.56,
    "52u_lav": 57.5
   },
@@ -30,58 +30,58 @@
    "52u_lav": 68.77
   },
   "GOOGL": {
-   "kurs": 265.35,
+   "kurs": 262.15,
    "forrige_luk": 269.95,
-   "i_dag_pct": -1.71,
+   "i_dag_pct": -2.89,
    "52u_hoej": 408.61,
    "52u_lav": 262.73
   },
   "ISRG": {
-   "kurs": 398.11,
+   "kurs": 399.47,
    "forrige_luk": 395.5,
-   "i_dag_pct": 0.66,
+   "i_dag_pct": 1.0,
    "52u_hoej": 603.88,
    "52u_lav": 328.57
   },
   "PODD": {
-   "kurs": 135.59,
+   "kurs": 136.02,
    "forrige_luk": 133.89,
-   "i_dag_pct": 1.27,
+   "i_dag_pct": 1.59,
    "52u_hoej": 299.8,
    "52u_lav": 126.4
   },
   "NOVO-B.CO": {
-   "kurs": 284.9,
+   "kurs": 284.2,
    "forrige_luk": 286.2,
-   "i_dag_pct": -0.45,
+   "i_dag_pct": -0.7,
    "52u_hoej": 409.95,
    "52u_lav": 224.25
   },
   "NVDA": {
-   "kurs": 124.75,
+   "kurs": 124.29,
    "forrige_luk": 124.7,
-   "i_dag_pct": 0.04,
+   "i_dag_pct": -0.33,
    "52u_hoej": 243.37,
    "52u_lav": 124.5
   },
   "^GSPC": {
-   "kurs": 7040.95,
+   "kurs": 7030.07,
    "forrige_luk": 7045.79,
-   "i_dag_pct": -0.07,
+   "i_dag_pct": -0.22,
    "52u_hoej": 7844.52,
    "52u_lav": 6316.91
   },
   "^IXIC": {
-   "kurs": 23329.67,
+   "kurs": 23279.63,
    "forrige_luk": 23339.94,
-   "i_dag_pct": -0.04,
+   "i_dag_pct": -0.26,
    "52u_hoej": 27722.75,
    "52u_lav": 20690.25
   },
   "DKK=X": {
-   "kurs": 6.92,
+   "kurs": 6.93,
    "forrige_luk": 6.95,
-   "i_dag_pct": -0.34,
+   "i_dag_pct": -0.22,
    "52u_hoej": 6.93,
    "52u_lav": 6.21
   }
