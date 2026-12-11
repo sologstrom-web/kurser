@@ -1,12 +1,8 @@
 {
- "opdateret_utc": "2026-12-10T23:45:07Z",
+ "opdateret_utc": "2026-12-11T00:00:18Z",
  "kurser": {
   "ASND": {
-   "kurs": 266.12,
-   "forrige_luk": 273.82,
-   "i_dag_pct": -2.81,
-   "52u_hoej": 286.15,
-   "52u_lav": 188.08
+   "fejl": "'currentTradingPeriod'"
   },
   "NU": {
    "kurs": 12.23,
@@ -80,9 +76,9 @@
   },
   "DKK=X": {
    "kurs": 6.94,
-   "forrige_luk": 6.86,
-   "i_dag_pct": 1.17,
-   "52u_hoej": 6.92,
+   "forrige_luk": 6.94,
+   "i_dag_pct": 0.03,
+   "52u_hoej": 6.93,
    "52u_lav": 6.21
   }
  }
