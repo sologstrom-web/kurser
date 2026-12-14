@@ -1,52 +1,52 @@
 {
- "opdateret_utc": "2026-12-14T17:00:11Z",
+ "opdateret_utc": "2026-12-14T17:15:09Z",
  "kurser": {
   "ASND": {
-   "kurs": 267.55,
+   "kurs": 268.42,
    "forrige_luk": 269.22,
-   "i_dag_pct": -0.62,
+   "i_dag_pct": -0.3,
    "52u_hoej": 286.15,
    "52u_lav": 188.08
   },
   "NU": {
-   "kurs": 12.51,
+   "kurs": 12.5,
    "forrige_luk": 12.63,
-   "i_dag_pct": -0.95,
+   "i_dag_pct": -1.03,
    "52u_hoej": 18.98,
    "52u_lav": 11.2
   },
   "SGI": {
-   "kurs": 61.75,
+   "kurs": 61.78,
    "forrige_luk": 63.72,
-   "i_dag_pct": -3.09,
+   "i_dag_pct": -3.04,
    "52u_hoej": 98.56,
    "52u_lav": 57.5
   },
   "ZTS": {
-   "kurs": 80.25,
+   "kurs": 80.48,
    "forrige_luk": 81.4,
-   "i_dag_pct": -1.41,
+   "i_dag_pct": -1.13,
    "52u_hoej": 132.49,
    "52u_lav": 68.77
   },
   "GOOGL": {
-   "kurs": 269.08,
+   "kurs": 270.92,
    "forrige_luk": 269.8,
-   "i_dag_pct": -0.27,
+   "i_dag_pct": 0.42,
    "52u_hoej": 408.61,
    "52u_lav": 262.07
   },
   "ISRG": {
-   "kurs": 413.85,
+   "kurs": 415.61,
    "forrige_luk": 402.06,
-   "i_dag_pct": 2.93,
+   "i_dag_pct": 3.37,
    "52u_hoej": 603.88,
    "52u_lav": 328.57
   },
   "PODD": {
-   "kurs": 138.4,
+   "kurs": 139.24,
    "forrige_luk": 134.82,
-   "i_dag_pct": 2.66,
+   "i_dag_pct": 3.28,
    "52u_hoej": 299.8,
    "52u_lav": 126.4
   },
@@ -58,23 +58,23 @@
    "52u_lav": 224.25
   },
   "NVDA": {
-   "kurs": 126.11,
+   "kurs": 125.81,
    "forrige_luk": 127.89,
-   "i_dag_pct": -1.4,
+   "i_dag_pct": -1.63,
    "52u_hoej": 243.37,
    "52u_lav": 123.88
   },
   "^GSPC": {
-   "kurs": 7044.22,
+   "kurs": 7039.67,
    "forrige_luk": 7065.27,
-   "i_dag_pct": -0.3,
+   "i_dag_pct": -0.36,
    "52u_hoej": 7844.52,
    "52u_lav": 6316.91
   },
   "^IXIC": {
-   "kurs": 23563.23,
+   "kurs": 23535.21,
    "forrige_luk": 23584.28,
-   "i_dag_pct": -0.09,
+   "i_dag_pct": -0.21,
    "52u_hoej": 27722.75,
    "52u_lav": 20690.25
   },
