@@ -1,52 +1,52 @@
 {
- "opdateret_utc": "2026-12-16T16:00:15Z",
+ "opdateret_utc": "2026-12-16T16:15:10Z",
  "kurser": {
   "ASND": {
-   "kurs": 267.94,
+   "kurs": 267.25,
    "forrige_luk": 264.96,
-   "i_dag_pct": 1.12,
+   "i_dag_pct": 0.86,
    "52u_hoej": 286.15,
    "52u_lav": 188.08
   },
   "NU": {
    "kurs": 12.35,
    "forrige_luk": 12.51,
-   "i_dag_pct": -1.27,
+   "i_dag_pct": -1.28,
    "52u_hoej": 18.98,
    "52u_lav": 11.2
   },
   "SGI": {
-   "kurs": 58.98,
+   "kurs": 58.66,
    "forrige_luk": 59.44,
-   "i_dag_pct": -0.77,
+   "i_dag_pct": -1.31,
    "52u_hoej": 98.56,
    "52u_lav": 57.5
   },
   "ZTS": {
-   "kurs": 77.17,
+   "kurs": 77.3,
    "forrige_luk": 77.2,
-   "i_dag_pct": -0.05,
+   "i_dag_pct": 0.13,
    "52u_hoej": 132.49,
    "52u_lav": 68.77
   },
   "GOOGL": {
-   "kurs": 260.85,
+   "kurs": 260.84,
    "forrige_luk": 261.0,
    "i_dag_pct": -0.06,
    "52u_hoej": 408.61,
    "52u_lav": 262.07
   },
   "ISRG": {
-   "kurs": 403.68,
+   "kurs": 404.11,
    "forrige_luk": 401.23,
-   "i_dag_pct": 0.61,
+   "i_dag_pct": 0.72,
    "52u_hoej": 603.88,
    "52u_lav": 328.57
   },
   "PODD": {
-   "kurs": 136.9,
+   "kurs": 137.38,
    "forrige_luk": 142.32,
-   "i_dag_pct": -3.81,
+   "i_dag_pct": -3.47,
    "52u_hoej": 299.8,
    "52u_lav": 126.4
   },
@@ -58,30 +58,30 @@
    "52u_lav": 224.25
   },
   "NVDA": {
-   "kurs": 119.74,
+   "kurs": 118.88,
    "forrige_luk": 118.33,
-   "i_dag_pct": 1.19,
+   "i_dag_pct": 0.46,
    "52u_hoej": 243.37,
    "52u_lav": 119.11
   },
   "^GSPC": {
-   "kurs": 6911.44,
+   "kurs": 6898.7,
    "forrige_luk": 6893.76,
-   "i_dag_pct": 0.26,
+   "i_dag_pct": 0.07,
    "52u_hoej": 7844.52,
    "52u_lav": 6316.91
   },
   "^IXIC": {
-   "kurs": 23178.99,
+   "kurs": 23091.73,
    "forrige_luk": 23108.89,
-   "i_dag_pct": 0.3,
+   "i_dag_pct": -0.07,
    "52u_hoej": 27722.75,
    "52u_lav": 20690.25
   },
   "DKK=X": {
-   "kurs": 7.0,
+   "kurs": 6.99,
    "forrige_luk": 6.95,
-   "i_dag_pct": 0.72,
+   "i_dag_pct": 0.64,
    "52u_hoej": 6.97,
    "52u_lav": 6.21
   }
