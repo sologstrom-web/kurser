@@ -1,52 +1,52 @@
 {
- "opdateret_utc": "2026-12-17T16:30:13Z",
+ "opdateret_utc": "2026-12-17T16:45:09Z",
  "kurser": {
   "ASND": {
-   "kurs": 268.12,
+   "kurs": 269.2,
    "forrige_luk": 265.94,
-   "i_dag_pct": 0.82,
+   "i_dag_pct": 1.23,
    "52u_hoej": 286.15,
    "52u_lav": 188.08
   },
   "NU": {
    "kurs": 12.74,
    "forrige_luk": 12.39,
-   "i_dag_pct": 2.87,
+   "i_dag_pct": 2.89,
    "52u_hoej": 18.98,
    "52u_lav": 11.2
   },
   "SGI": {
-   "kurs": 57.79,
+   "kurs": 57.9,
    "forrige_luk": 57.65,
-   "i_dag_pct": 0.24,
+   "i_dag_pct": 0.43,
    "52u_hoej": 98.56,
    "52u_lav": 57.5
   },
   "ZTS": {
-   "kurs": 77.85,
+   "kurs": 77.91,
    "forrige_luk": 76.43,
-   "i_dag_pct": 1.86,
+   "i_dag_pct": 1.94,
    "52u_hoej": 132.49,
    "52u_lav": 68.77
   },
   "GOOGL": {
-   "kurs": 278.21,
+   "kurs": 278.92,
    "forrige_luk": 267.05,
-   "i_dag_pct": 4.18,
+   "i_dag_pct": 4.44,
    "52u_hoej": 408.61,
    "52u_lav": 259.0
   },
   "ISRG": {
-   "kurs": 409.2,
+   "kurs": 410.58,
    "forrige_luk": 407.17,
-   "i_dag_pct": 0.5,
+   "i_dag_pct": 0.84,
    "52u_hoej": 603.88,
    "52u_lav": 328.57
   },
   "PODD": {
-   "kurs": 143.03,
+   "kurs": 142.9,
    "forrige_luk": 138.91,
-   "i_dag_pct": 2.97,
+   "i_dag_pct": 2.88,
    "52u_hoej": 299.8,
    "52u_lav": 126.4
   },
@@ -58,30 +58,30 @@
    "52u_lav": 224.25
   },
   "NVDA": {
-   "kurs": 135.64,
+   "kurs": 135.8,
    "forrige_luk": 124.9,
-   "i_dag_pct": 8.6,
+   "i_dag_pct": 8.73,
    "52u_hoej": 243.37,
    "52u_lav": 118.25
   },
   "^GSPC": {
-   "kurs": 7155.46,
+   "kurs": 7164.97,
    "forrige_luk": 6969.9,
-   "i_dag_pct": 2.66,
+   "i_dag_pct": 2.8,
    "52u_hoej": 7844.52,
    "52u_lav": 6316.91
   },
   "^IXIC": {
-   "kurs": 24262.29,
+   "kurs": 24296.94,
    "forrige_luk": 23429.28,
-   "i_dag_pct": 3.56,
+   "i_dag_pct": 3.7,
    "52u_hoej": 27722.75,
    "52u_lav": 20690.25
   },
   "DKK=X": {
    "kurs": 6.98,
    "forrige_luk": 7.0,
-   "i_dag_pct": -0.36,
+   "i_dag_pct": -0.37,
    "52u_hoej": 7.0,
    "52u_lav": 6.21
   }
