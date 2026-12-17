@@ -1,5 +1,5 @@
 {
- "opdateret_utc": "2026-12-17T00:00:08Z",
+ "opdateret_utc": "2026-12-17T00:15:07Z",
  "kurser": {
   "ASND": {
    "kurs": 266.07,
@@ -65,9 +65,9 @@
    "52u_lav": 119.11
   },
   "^GSPC": {
-   "kurs": 6974.08,
+   "kurs": 6893.46,
    "forrige_luk": 6893.76,
-   "i_dag_pct": 1.17,
+   "i_dag_pct": -0.0,
    "52u_hoej": 7844.52,
    "52u_lav": 6316.91
   },
@@ -81,8 +81,8 @@
   "DKK=X": {
    "kurs": 7.0,
    "forrige_luk": 7.01,
-   "i_dag_pct": -0.05,
-   "52u_hoej": 6.97,
+   "i_dag_pct": -0.08,
+   "52u_hoej": 7.0,
    "52u_lav": 6.21
   }
  }
