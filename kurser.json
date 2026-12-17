@@ -1,5 +1,5 @@
 {
- "opdateret_utc": "2026-12-17T04:45:07Z",
+ "opdateret_utc": "2026-12-17T05:00:08Z",
  "kurser": {
   "ASND": {
    "kurs": 266.07,
@@ -34,7 +34,7 @@
    "forrige_luk": 261.0,
    "i_dag_pct": 1.92,
    "52u_hoej": 408.61,
-   "52u_lav": 262.07
+   "52u_lav": 259.0
   },
   "ISRG": {
    "kurs": 407.17,
@@ -62,7 +62,7 @@
    "forrige_luk": 118.33,
    "i_dag_pct": 4.18,
    "52u_hoej": 243.37,
-   "52u_lav": 119.11
+   "52u_lav": 118.25
   },
   "^GSPC": {
    "kurs": 6974.08,
