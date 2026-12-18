@@ -1,8 +1,12 @@
 {
- "opdateret_utc": "2026-12-18T22:15:17Z",
+ "opdateret_utc": "2026-12-18T22:45:08Z",
  "kurser": {
   "ASND": {
-   "fejl": "'currentTradingPeriod'"
+   "kurs": 270.75,
+   "forrige_luk": 268.72,
+   "i_dag_pct": 0.76,
+   "52u_hoej": 286.15,
+   "52u_lav": 188.08
   },
   "NU": {
    "kurs": 12.76,
