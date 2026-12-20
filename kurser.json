@@ -1,5 +1,5 @@
 {
- "opdateret_utc": "2026-12-18T22:45:08Z",
+ "opdateret_utc": "2026-12-20T23:00:07Z",
  "kurser": {
   "ASND": {
    "kurs": 270.75,
@@ -79,9 +79,9 @@
    "52u_lav": 20690.25
   },
   "DKK=X": {
-   "kurs": 7.01,
+   "kurs": 6.97,
    "forrige_luk": 6.97,
-   "i_dag_pct": 0.6,
+   "i_dag_pct": -0.0,
    "52u_hoej": 7.01,
    "52u_lav": 6.21
   }
