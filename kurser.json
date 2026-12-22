@@ -1,87 +1,87 @@
 {
- "opdateret_utc": "2026-12-22T15:15:10Z",
+ "opdateret_utc": "2026-12-22T15:30:11Z",
  "kurser": {
   "ASND": {
-   "kurs": 266.87,
+   "kurs": 266.22,
    "forrige_luk": 267.85,
-   "i_dag_pct": -0.37,
+   "i_dag_pct": -0.61,
    "52u_hoej": 286.15,
    "52u_lav": 188.08
   },
   "NU": {
-   "kurs": 12.99,
+   "kurs": 13.02,
    "forrige_luk": 12.87,
-   "i_dag_pct": 0.93,
+   "i_dag_pct": 1.13,
    "52u_hoej": 18.98,
    "52u_lav": 11.2
   },
   "SGI": {
-   "kurs": 58.05,
+   "kurs": 58.15,
    "forrige_luk": 58.93,
-   "i_dag_pct": -1.49,
+   "i_dag_pct": -1.32,
    "52u_hoej": 98.56,
    "52u_lav": 57.01
   },
   "ZTS": {
-   "kurs": 82.92,
+   "kurs": 83.25,
    "forrige_luk": 81.7,
-   "i_dag_pct": 1.49,
+   "i_dag_pct": 1.9,
    "52u_hoej": 132.49,
    "52u_lav": 68.77
   },
   "GOOGL": {
-   "kurs": 287.81,
+   "kurs": 290.0,
    "forrige_luk": 291.95,
-   "i_dag_pct": -1.42,
+   "i_dag_pct": -0.67,
    "52u_hoej": 408.61,
    "52u_lav": 259.0
   },
   "ISRG": {
-   "kurs": 433.61,
+   "kurs": 433.3,
    "forrige_luk": 430.7,
-   "i_dag_pct": 0.68,
+   "i_dag_pct": 0.6,
    "52u_hoej": 603.88,
    "52u_lav": 328.57
   },
   "PODD": {
-   "kurs": 139.45,
+   "kurs": 139.99,
    "forrige_luk": 142.3,
-   "i_dag_pct": -2.0,
+   "i_dag_pct": -1.63,
    "52u_hoej": 299.8,
    "52u_lav": 126.4
   },
   "NOVO-B.CO": {
-   "kurs": 272.05,
+   "kurs": 272.65,
    "forrige_luk": 269.6,
-   "i_dag_pct": 0.91,
+   "i_dag_pct": 1.13,
    "52u_hoej": 409.95,
    "52u_lav": 224.25
   },
   "NVDA": {
-   "kurs": 135.27,
+   "kurs": 136.0,
    "forrige_luk": 142.19,
-   "i_dag_pct": -4.86,
+   "i_dag_pct": -4.35,
    "52u_hoej": 243.37,
    "52u_lav": 118.25
   },
   "^GSPC": {
-   "kurs": 7301.9,
+   "kurs": 7317.57,
    "forrige_luk": 7348.54,
-   "i_dag_pct": -0.63,
+   "i_dag_pct": -0.42,
    "52u_hoej": 7844.52,
    "52u_lav": 6316.91
   },
   "^IXIC": {
-   "kurs": 24687.09,
+   "kurs": 24772.17,
    "forrige_luk": 25015.19,
-   "i_dag_pct": -1.31,
+   "i_dag_pct": -0.97,
    "52u_hoej": 27722.75,
    "52u_lav": 20690.25
   },
   "DKK=X": {
    "kurs": 6.98,
    "forrige_luk": 6.98,
-   "i_dag_pct": -0.04,
+   "i_dag_pct": -0.02,
    "52u_hoej": 7.01,
    "52u_lav": 6.21
   }
