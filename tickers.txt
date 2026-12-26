@@ -1,5 +1,4 @@
    ASND
-   
    SGI
    ZTS
    GOOGL
