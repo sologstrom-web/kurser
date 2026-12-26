@@ -1,5 +1,5 @@
    ASND
-   NU
+   
    SGI
    ZTS
    GOOGL
