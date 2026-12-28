@@ -1,5 +1,5 @@
 {
- "opdateret_utc": "2026-12-28T21:15:08Z",
+ "opdateret_utc": "2026-12-28T21:30:09Z",
  "kurser": {
   "ASND": {
    "kurs": 261.14,
@@ -9,16 +9,16 @@
    "52u_lav": 188.08
   },
   "SGI": {
-   "kurs": 58.52,
+   "kurs": 58.54,
    "forrige_luk": 58.85,
-   "i_dag_pct": -0.56,
+   "i_dag_pct": -0.53,
    "52u_hoej": 98.56,
    "52u_lav": 57.01
   },
   "ZTS": {
-   "kurs": 84.3,
+   "kurs": 84.33,
    "forrige_luk": 84.38,
-   "i_dag_pct": -0.09,
+   "i_dag_pct": -0.06,
    "52u_hoej": 132.49,
    "52u_lav": 68.77
   },
@@ -74,7 +74,7 @@
   "DKK=X": {
    "kurs": 7.01,
    "forrige_luk": 6.98,
-   "i_dag_pct": 0.33,
+   "i_dag_pct": 0.32,
    "52u_hoej": 7.01,
    "52u_lav": 6.21
   }
