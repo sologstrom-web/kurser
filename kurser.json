@@ -1,5 +1,5 @@
 {
- "opdateret_utc": "2026-12-29T14:15:08Z",
+ "opdateret_utc": "2026-12-29T14:30:10Z",
  "kurser": {
   "ASND": {
    "kurs": 261.14,
@@ -17,50 +17,50 @@
   },
   "ZTS": {
    "kurs": 84.33,
-   "forrige_luk": 84.3,
-   "i_dag_pct": 0.04,
+   "forrige_luk": 84.38,
+   "i_dag_pct": -0.06,
    "52u_hoej": 132.49,
    "52u_lav": 68.77
   },
   "GOOGL": {
-   "kurs": 290.16,
-   "forrige_luk": 290.14,
-   "i_dag_pct": 0.01,
+   "kurs": 289.03,
+   "forrige_luk": 290.13,
+   "i_dag_pct": -0.38,
    "52u_hoej": 408.61,
    "52u_lav": 259.0
   },
   "ISRG": {
-   "kurs": 436.4,
-   "forrige_luk": 437.0,
-   "i_dag_pct": -0.14,
+   "kurs": 435.38,
+   "forrige_luk": 436.98,
+   "i_dag_pct": -0.37,
    "52u_hoej": 603.88,
    "52u_lav": 328.57
   },
   "PODD": {
    "kurs": 143.86,
-   "forrige_luk": 143.86,
-   "i_dag_pct": 0.0,
+   "forrige_luk": 143.7,
+   "i_dag_pct": 0.11,
    "52u_hoej": 299.8,
    "52u_lav": 126.4
   },
   "NOVO-B.CO": {
-   "kurs": 282.05,
+   "kurs": 281.0,
    "forrige_luk": 283.25,
-   "i_dag_pct": -0.42,
+   "i_dag_pct": -0.79,
    "52u_hoej": 409.95,
    "52u_lav": 224.25
   },
   "NVDA": {
-   "kurs": 141.85,
-   "forrige_luk": 141.81,
-   "i_dag_pct": 0.03,
+   "kurs": 141.81,
+   "forrige_luk": 141.91,
+   "i_dag_pct": -0.07,
    "52u_hoej": 243.37,
    "52u_lav": 118.25
   },
   "^GSPC": {
-   "kurs": 7418.97,
-   "forrige_luk": 7430.93,
-   "i_dag_pct": -0.16,
+   "kurs": 7405.28,
+   "forrige_luk": 7419.22,
+   "i_dag_pct": -0.19,
    "52u_hoej": 7844.52,
    "52u_lav": 6316.91
   },
@@ -74,7 +74,7 @@
   "DKK=X": {
    "kurs": 7.0,
    "forrige_luk": 7.0,
-   "i_dag_pct": -0.04,
+   "i_dag_pct": -0.05,
    "52u_hoej": 7.01,
    "52u_lav": 6.21
   }
