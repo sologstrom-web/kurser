@@ -1,76 +1,80 @@
 {
- "opdateret_utc": "2026-12-30T15:15:18Z",
+ "opdateret_utc": "2026-12-30T15:30:10Z",
  "kurser": {
   "ASND": {
-   "fejl": "'currentTradingPeriod'"
+   "kurs": 260.18,
+   "forrige_luk": 261.58,
+   "i_dag_pct": -0.54,
+   "52u_hoej": 286.15,
+   "52u_lav": 188.08
   },
   "SGI": {
-   "kurs": 57.35,
+   "kurs": 57.23,
    "forrige_luk": 58.01,
-   "i_dag_pct": -1.14,
+   "i_dag_pct": -1.34,
    "52u_hoej": 98.56,
    "52u_lav": 57.01
   },
   "ZTS": {
-   "kurs": 83.06,
+   "kurs": 82.96,
    "forrige_luk": 82.65,
-   "i_dag_pct": 0.5,
+   "i_dag_pct": 0.37,
    "52u_hoej": 132.49,
    "52u_lav": 68.77
   },
   "GOOGL": {
-   "kurs": 283.98,
+   "kurs": 283.3,
    "forrige_luk": 284.09,
-   "i_dag_pct": -0.04,
+   "i_dag_pct": -0.28,
    "52u_hoej": 408.61,
    "52u_lav": 259.0
   },
   "ISRG": {
-   "kurs": 432.94,
+   "kurs": 431.65,
    "forrige_luk": 432.33,
-   "i_dag_pct": 0.14,
+   "i_dag_pct": -0.16,
    "52u_hoej": 603.88,
    "52u_lav": 328.57
   },
   "PODD": {
-   "kurs": 140.19,
+   "kurs": 139.4,
    "forrige_luk": 139.4,
-   "i_dag_pct": 0.57,
+   "i_dag_pct": 0.0,
    "52u_hoej": 299.8,
    "52u_lav": 126.4
   },
   "NOVO-B.CO": {
-   "kurs": 282.9,
+   "kurs": 282.85,
    "forrige_luk": 282.05,
-   "i_dag_pct": 0.3,
+   "i_dag_pct": 0.28,
    "52u_hoej": 409.95,
    "52u_lav": 224.25
   },
   "NVDA": {
-   "kurs": 138.29,
+   "kurs": 137.97,
    "forrige_luk": 139.71,
-   "i_dag_pct": -1.02,
+   "i_dag_pct": -1.25,
    "52u_hoej": 243.37,
    "52u_lav": 118.25
   },
   "^GSPC": {
-   "kurs": 7392.5,
+   "kurs": 7383.55,
    "forrige_luk": 7393.38,
-   "i_dag_pct": -0.01,
+   "i_dag_pct": -0.13,
    "52u_hoej": 7844.52,
    "52u_lav": 6316.91
   },
   "^IXIC": {
-   "kurs": 24946.69,
+   "kurs": 24916.47,
    "forrige_luk": 24935.95,
-   "i_dag_pct": 0.04,
+   "i_dag_pct": -0.08,
    "52u_hoej": 27722.75,
    "52u_lav": 20690.25
   },
   "DKK=X": {
    "kurs": 7.04,
    "forrige_luk": 7.03,
-   "i_dag_pct": 0.16,
+   "i_dag_pct": 0.12,
    "52u_hoej": 7.03,
    "52u_lav": 6.21
   }
