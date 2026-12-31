@@ -1,5 +1,5 @@
 {
- "opdateret_utc": "2026-12-31T09:00:09Z",
+ "opdateret_utc": "2026-12-31T09:15:07Z",
  "kurser": {
   "ASND": {
    "kurs": 258.31,
@@ -24,8 +24,8 @@
   },
   "GOOGL": {
    "kurs": 282.05,
-   "forrige_luk": 284.09,
-   "i_dag_pct": -0.72,
+   "forrige_luk": 281.6,
+   "i_dag_pct": 0.16,
    "52u_hoej": 408.61,
    "52u_lav": 259.0
   },
@@ -52,8 +52,8 @@
   },
   "NVDA": {
    "kurs": 136.67,
-   "forrige_luk": 139.71,
-   "i_dag_pct": -2.18,
+   "forrige_luk": 135.95,
+   "i_dag_pct": 0.53,
    "52u_hoej": 243.37,
    "52u_lav": 118.25
   },
@@ -74,7 +74,7 @@
   "DKK=X": {
    "kurs": 7.06,
    "forrige_luk": 7.05,
-   "i_dag_pct": 0.13,
+   "i_dag_pct": 0.05,
    "52u_hoej": 7.05,
    "52u_lav": 6.21
   }
