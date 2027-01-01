@@ -1,8 +1,12 @@
 {
- "opdateret_utc": "2027-01-01T21:15:18Z",
+ "opdateret_utc": "2027-01-01T21:30:08Z",
  "kurser": {
   "ASND": {
-   "fejl": "'currentTradingPeriod'"
+   "kurs": 256.65,
+   "forrige_luk": 258.31,
+   "i_dag_pct": -0.64,
+   "52u_hoej": 286.15,
+   "52u_lav": 188.08
   },
   "SGI": {
    "kurs": 56.33,
